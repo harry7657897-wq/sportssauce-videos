@@ -1,0 +1,6 @@
+*.onnx
+voices.bin
+__pycache__/
+*_mix.wav
+*_voice.wav
+*_stills.png
