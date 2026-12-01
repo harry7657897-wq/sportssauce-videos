@@ -57,3 +57,22 @@ Note: team in a photo may be OLD (e.g. Giannis, KD, Rodgers, Brady have moved on
 | photos_wemby | l_lak | Luka Dončić | Erik Drost, CC BY 4.0 | _l_lak_cut.png, _l_lak_cut2.png |  |
 | photos_wemby | l_smile | Luka Dončić | U.S. Embassy Ljubljana, Public domain | - |  |
 | photos_wemby | castle | Stephon Castle | Petsbikes, CC BY-SA 4.0 | _castle_cut.png, _castle_cut2.png | use cropped castle.jpg as polaroid |
+| photos_bank | rice_a | Jerry Rice (retired; 49ers legend) | Anthony Quintano, CC BY 2.0 | _rice_a_cut.png |  |
+| photos_bank | emmitt_a | Emmitt Smith (retired; Cowboys legend) | John Trainor, CC BY 2.0 | _emmitt_a_cut.png | small figure in frame: fine as cut-out |
+| photos_bank | emmitt_b | Emmitt Smith (retired; Cowboys legend) | Anthony Quintano, CC BY 2.0 | _emmitt_b_cut.png |  |
+| photos_bank | peyton_a | Peyton Manning (retired; peyton_a Broncos ring-of-fame jacket, peyton_c Colts jacket) | All-Pro Reels, CC BY-SA 2.0 | _peyton_a_cut.png |  |
+| photos_bank | peyton_b | Peyton Manning (retired; peyton_a Broncos ring-of-fame jacket, peyton_c Colts jacket) | Gage Skidmore, CC BY-SA 2.0 | - | seated on stage: polaroid only |
+| photos_bank | peyton_c | Peyton Manning (retired; peyton_a Broncos ring-of-fame jacket, peyton_c Colts jacket) | All-Pro Reels, CC BY-SA 2.0 | _peyton_c_cut.png |  |
+| photos_bank | allen_a | Josh Allen (Bills) | All-Pro Reels, CC BY-SA 2.0 | _allen_a_cut.png |  |
+| photos_bank | allen_b | Josh Allen (Bills) | All-Pro Reels, CC BY-SA 2.0 | _allen_b_cut.png |  |
+| photos_bank | allen_c | Josh Allen (Bills) | Erik Drost, CC BY 2.0 | _allen_c_cut.png |  |
+| photos_bank | lamar_a | Lamar Jackson (Ravens) | All-Pro Reels, CC BY-SA 2.0 | _lamar_a_cut.png | teammate's arm at left edge: prefer polaroid |
+| photos_bank | lamar_b | Lamar Jackson (Ravens) | Maryland GovPics, CC BY 2.0 | _lamar_b_cut.png |  |
+| photos_bank | burrow_a | Joe Burrow (Bengals; burrow_b = LSU college) | All-Pro Reels, CC BY-SA 2.0 | _burrow_a_cut.png |  |
+| photos_bank | burrow_b | Joe Burrow (Bengals; burrow_b = LSU college) | Tammy Anthony Baker, CC BY-SA 4.0 | - | college (LSU) photo: polaroid, say 'at LSU' |
+| photos_bank | burrow_c | Joe Burrow (Bengals; burrow_b = LSU college) | All-Pro Reels, CC BY-SA 2.0 | _burrow_c_cut.png |  |
+| photos_bank | hurts_a | Jalen Hurts (Eagles) | All-Pro Reels, CC BY-SA 2.0 | _hurts_a_cut.png |  |
+| photos_bank | hurts_b | Jalen Hurts (Eagles) | All-Pro Reels, CC BY-SA 2.0 | _hurts_b_cut.png |  |
+| photos_bank | hurts_c | Jalen Hurts (Eagles) | Staff Sgt. Charles Casner, Public domain | _hurts_c_cut.png |  |
+| photos_bank | stroud_a | C.J. Stroud (2023 NFL Combine) | Tennessee Titans, CC BY 3.0 | - | combine press-conference still: polaroid/headline only |
+| photos_bank | lamb_a | CeeDee Lamb (Cowboys; event photo) | Gage Skidmore, CC BY-SA 3.0 | _lamb_a_cut.png |  |
