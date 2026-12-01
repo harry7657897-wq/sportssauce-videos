@@ -76,3 +76,19 @@ Note: team in a photo may be OLD (e.g. Giannis, KD, Rodgers, Brady have moved on
 | photos_bank | hurts_c | Jalen Hurts (Eagles) | Staff Sgt. Charles Casner, Public domain | _hurts_c_cut.png |  |
 | photos_bank | stroud_a | C.J. Stroud (2023 NFL Combine) | Tennessee Titans, CC BY 3.0 | - | combine press-conference still: polaroid/headline only |
 | photos_bank | lamb_a | CeeDee Lamb (Cowboys; event photo) | Gage Skidmore, CC BY-SA 3.0 | _lamb_a_cut.png |  |
+| photos_bank | garrett_a | Myles Garrett (garrett_a 2026 photo in front of a Rams backdrop; others Browns) — verify current team | WOH3030, CC0 | _garrett_a_cut.png | fan in background: polaroid only |
+| photos_bank | garrett_b | Myles Garrett (garrett_a 2026 photo in front of a Rams backdrop; others Browns) — verify current team | Erik Drost, CC BY 2.0 | _garrett_b_cut.png |  |
+| photos_bank | chase_a | Ja'Marr Chase (Bengals) | All-Pro Reels, CC BY-SA 2.0 | _chase_a_cut.png |  |
+| photos_bank | lamb_b | CeeDee Lamb (Cowboys) | AlexanderJonesi, CC BY-SA 2.0 | _lamb_b_cut.png |  |
+| photos_bank | garrett_c | Myles Garrett (garrett_a 2026 photo in front of a Rams backdrop; others Browns) — verify current team | Erik Drost, CC BY 4.0 | _garrett_c_cut.png |  |
+| photos_bank | garrett_d | Myles Garrett (garrett_a 2026 photo in front of a Rams backdrop; others Browns) — verify current team | Erik Drost, CC BY 2.0 | _garrett_d_cut.png | shirtless camp photo: prefer other Garrett photos |
+| photos_bank | garrett_e | Myles Garrett (garrett_a 2026 photo in front of a Rams backdrop; others Browns) — verify current team | Erik Drost, CC BY 2.0 | _garrett_e_cut.png |  |
+| photos_bank | garrett_f | Myles Garrett (garrett_a 2026 photo in front of a Rams backdrop; others Browns) — verify current team | Erik Drost, CC BY 2.0 | _garrett_f_cut.png |  |
+| photos_bank | watt_a | T.J. Watt (Steelers) | Erik Drost, CC BY 2.0 | _watt_a_cut.png |  |
+| photos_bank | watt_b | T.J. Watt (Steelers) | Cramerwiki, CC0 | _watt_b_cut.png |  |
+| photos_bank | watt_c | T.J. Watt (Steelers) | Joshua J. Seybert, Public domain | _watt_c_cut.png |  |
+| photos_bank | parsons_a | Micah Parsons (Packers, 2025) | All-Pro Reels, CC BY-SA 4.0 | _parsons_a_cut.png |  |
+| photos_bank | clark_a | Caitlin Clark (WNBA, Indiana Fever) | John Mac, CC BY-SA 2.0 | _clark_a_cut.png |  |
+| photos_bank | clark_b | Caitlin Clark (WNBA, Indiana Fever) | Des Moines Public Schools, CC BY-SA 2.0 | _clark_b_cut.png |  |
+| photos_bank | clark_c | Caitlin Clark (WNBA, Indiana Fever) | John Mac, CC BY-SA 2.0 | _clark_c_cut.png | ball blurred in cut-out: polaroid only |
+| photos_bank | clark_d | Caitlin Clark (WNBA, Indiana Fever) | JazzyJoeyD, CC BY-SA 4.0 | - | 2024 WNBA Draft press conference: polaroid only |
