@@ -71,6 +71,10 @@ def make_bg(jersey):
     return bg
 
 def logo(d, x, y, size=40):
+    bp = os.path.join(HERE, "brand", "logo_square.png")
+    if TH.get("style") == "light" and os.path.exists(bp) and getattr(d, "_image", None) is not None:
+        b = Image.open(bp).convert("RGB").resize((112, 112), Image.LANCZOS)
+        d._image.paste(b, (x, y - 24)); return
     if TH.get("style") == "light":
         f = M(30, 900); w = tw(d, "SPORTS SAUCE", f)
         d.rounded_rectangle((x, y - 4, x + w + 36, y + 50), 10, fill=TH["logo"])

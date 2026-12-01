@@ -22,11 +22,17 @@ Instagram is disabled — do not post there. All dates/times in content follow *
 - **NFL slot** (≈10:30 PM IST / 12 PM ET): NFL topic. On Sun/Mon/Tue/Fri (US) prefer reactions to the latest games; other days evergreen (records, "stats that sound fake", Guess the Player, all-time debates). Use only NFL players in the photo bank, or typography-only scenes.
 
 ## Daily Facebook photo posts (2 a day, one run)
-- One run makes **two** 1080x1350 graphics with `engine/card.py` (see its docstring): one **NBA**, one **NFL**. Formats: stat card, "this or that" debate (two cut-outs), countdown to a milestone, quiz ("Guess the player from 3 stats"), record card. Never repeat a topic in posted.md.
-- Same fact rules as videos (2+ sources this run, check records weren't recently broken). Credits on the card and in the caption.
-- Look at each PNG before posting. Save as `posts/<slug>.png` on the `videos` branch, push, then post with Windsor `facebook_organic` `create_photo_post` (account `1436529766217969`) using `image_url` = `https://raw.githubusercontent.com/harry7657897-wq/sportssauce-videos/videos/posts/<slug>.png`:
+- Make each post with **`engine/post.py`** (news style, like ESPN/B-R/EssentiallySports graphics; the Sports Sauce logo badge is added top-right automatically). Read its docstring. Templates:
+  - `headline` — full-bleed player photo, dark fade, huge condensed uppercase headline with the key phrase in the accent colour + a sub-line (e.g. "LOST 7 STRAIGHT / BLEW DOUBLE-DIGIT LEADS IN 4 OF 7").
+  - `boxed` — headline lines on white boxes over the photo (game results: "X BEAT Y 37-20 / TO MOVE TO 8-3").
+  - `quote` — photo + white quote panel, name tag in team colour + context line. **Quote must be exact, short (under ~25 words), from a named reliable source, and verified in 2 sources**; say "(via OUTLET)" in context when it came from an interview/report.
+  - `list` — scoreboard/ranking list (streaks, top games, odds-style tables) with a player cut-out on the right.
+  - `split` — two players side by side + headline (trade rumours, debates, matchups).
+- Daily mix: one **NBA** + one **NFL** post. Prefer the freshest verified news (results, streaks, coach/player quotes, trades — use "reportedly"/"potential" for rumours), else evergreen (records, debates, "this or that").
+- **No team or league logos**, no other outlets' graphics or photos — only photo-bank photos with credits. Never show a player in a photo whose team contradicts the headline (photos may be old-team: prefer close-ups where the jersey matters less, or say "former").
+- Same fact rules as videos. Look at each PNG before posting. Save as `posts/<slug>.png` on the `videos` branch, push, then post with Windsor `facebook_organic` `create_photo_post` (account `1436529766217969`) using `image_url` = `https://raw.githubusercontent.com/harry7657897-wq/sportssauce-videos/videos/posts/<slug>.png`:
   post #1 right away (≈9:30 AM ET); post #2 with `scheduled_publish_time` ≈ 5:30 PM ET the same US day (UTC ISO 8601).
-- Caption: hook line, the verified stat(s), a question to drive comments, "Follow Sports Sauce for more", photo credit, 3–6 hashtags. Log both in posted.md.
+- Caption: hook line, the verified facts, a question to drive comments, "Follow Sports Sauce for more", photo credit, 3–6 hashtags. Log both in posted.md.
 
 ## Pipeline (engine/)
 1. `cd engine && bash setup.sh` (installs deps, downloads the voice model from GitHub).
