@@ -4,6 +4,8 @@
 |---|---|---|---|---|
 | 2026-11-30 | records-unbreakable | 3 NBA Records That Will NEVER Be Broken | pending (rate-limited) | 1436529766217969_122107075605558468 |
 | 2026-11-30 | wemby-40-celtics | Wemby Drops 40, 10 & 7 Blocks on the Celtics 🔥 #shorts | NOT UPLOADED — stale (both teams played Nov 30); do not upload | 1436529766217969_122107144299558468 |
+| 2026-12-01 | celtics-rout-mavs-125-101 (FB photo) | Celtics rout Mavs 125-101, snap Dallas' 5-game streak; Tatum 22 pts 10 ast | — | 1436529766217969_122107572681558468 |
+| 2026-12-01 | chiefs-at-rams-tnf-preview (FB photo, scheduled 5:30 PM ET) | Chiefs (8-3) at Rams (7-4) TNF Dec 3 preview | — | 1436529766217969_122107572819558468 |
 
 Earlier (posted manually): Klay 14 threes from Ray Allen; 3 NBA stats that sound fake; Rodgers meltdown; Thanksgiving finishes; Rodman & Shelton split; LeBron record at 41; KD 33K; Warriors without Curry; no NBA on Thanksgiving. Wemby vs Luka (Nov 27 game) was NOT posted — don't post it now, it's stale.
 
