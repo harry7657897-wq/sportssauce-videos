@@ -10,6 +10,7 @@ Instagram is disabled — do not post there. All dates/times in content follow *
   `engine/PHOTOS.md` lists every slot with the player's name, credit, cut-outs and notes. `photos_bank/` holds NBA (Jokić, Giannis, Tatum, Jaylen Brown) and NFL (Mahomes, Kelce, Rodgers, Brady) players. Photos may show a player's OLD team — never present an old-team photo as their current team in text.
 - **No date on the video**, no match footage, no league logos as graphics. Don't copy other creators' scripts.
 - **Variety:** do not repeat a topic already posted (check `posted.md`). Rotate formats: news reaction, records, "stats that sound fake", milestone countdown/celebration, Guess the Player, debate.
+- **Freshness:** a game-reaction video must be about each team's MOST RECENT game. Before picking one, check (2 sources) whether either team has played again since; if so, skip it and choose a fresher game or an evergreen topic. Re-check this right before posting too.
 - Only pick a topic whose players are in the photo bank (or use no player photos at all — typography-only scenes are fine).
 
 ## Cut-outs must look clean
