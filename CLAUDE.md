@@ -21,6 +21,13 @@ Instagram is disabled — do not post there. All dates/times in content follow *
 - **NBA slot** (≈7:30 AM IST / 9 PM ET): NBA topic (news if big, else evergreen).
 - **NFL slot** (≈10:30 PM IST / 12 PM ET): NFL topic. On Sun/Mon/Tue/Fri (US) prefer reactions to the latest games; other days evergreen (records, "stats that sound fake", Guess the Player, all-time debates). Use only NFL players in the photo bank, or typography-only scenes.
 
+## Daily Facebook photo posts (2 a day, one run)
+- One run makes **two** 1080x1350 graphics with `engine/card.py` (see its docstring): one **NBA**, one **NFL**. Formats: stat card, "this or that" debate (two cut-outs), countdown to a milestone, quiz ("Guess the player from 3 stats"), record card. Never repeat a topic in posted.md.
+- Same fact rules as videos (2+ sources this run, check records weren't recently broken). Credits on the card and in the caption.
+- Look at each PNG before posting. Save as `posts/<slug>.png` on the `videos` branch, push, then post with Windsor `facebook_organic` `create_photo_post` (account `1436529766217969`) using `image_url` = `https://raw.githubusercontent.com/harry7657897-wq/sportssauce-videos/videos/posts/<slug>.png`:
+  post #1 right away (≈9:30 AM ET); post #2 with `scheduled_publish_time` ≈ 5:30 PM ET the same US day (UTC ISO 8601).
+- Caption: hook line, the verified stat(s), a question to drive comments, "Follow Sports Sauce for more", photo credit, 3–6 hashtags. Log both in posted.md.
+
 ## Pipeline (engine/)
 1. `cd engine && bash setup.sh` (installs deps, downloads the voice model from GitHub).
 2. Copy the closest episode file as a template (`ep_records.py` = 3-item list, `ep_wemby.py` = game recap,
