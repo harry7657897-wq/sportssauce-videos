@@ -5,12 +5,21 @@ and the **Facebook Page "Sports Sauce"** as a Reel (Windsor `facebook_organic`, 
 Instagram is disabled — do not post there. All dates/times in content follow **US Eastern time**.
 
 ## Hard rules
-- **Facts:** research with WebSearch first; every number must come from a source you retrieved this run (NBA.com, ESPN, AP, Basketball-Reference…). Check arithmetic in code. Use "reportedly" for unconfirmed news. Never guess.
+- **Facts — re-check EVERYTHING, every run (also before any repost/reuse of an old video):** research with WebSearch first; every number must come from a source you retrieved *this run* — confirm each stat/record in **at least two independent sources** (NBA: NBA.com, ESPN, AP, Basketball-Reference; NFL: NFL.com, ESPN, AP, Pro-Football-Reference). For any "record"/"only player"/"never broken" claim, search specifically for whether it was **broken, tied or changed recently** (e.g. Bam Adebayo's 83 points in March 2026 moved Kobe's 81 to 3rd). Check current team, active/retired status and career totals of anyone named. Check arithmetic in code. Use "reportedly" for unconfirmed news. If a fact can't be confirmed, cut it or pick another topic — never guess.
 - **Photos:** use ONLY the photo bank in `engine/PHOTOS.md` (Wikimedia Commons, licensed). Never download or use other photos of players (no Getty, news sites, social media, AI images). Show the credit in small text on screen whenever a photo is visible, and put credits in the captions ("📸 Photo credit shown in video").
   `engine/PHOTOS.md` lists every slot with the player's name, credit, cut-outs and notes. `photos_bank/` holds NBA (Jokić, Giannis, Tatum, Jaylen Brown) and NFL (Mahomes, Kelce, Rodgers, Brady) players. Photos may show a player's OLD team — never present an old-team photo as their current team in text.
 - **No date on the video**, no match footage, no league logos as graphics. Don't copy other creators' scripts.
 - **Variety:** do not repeat a topic already posted (check `posted.md`). Rotate formats: news reaction, records, "stats that sound fake", milestone countdown/celebration, Guess the Player, debate.
 - Only pick a topic whose players are in the photo bank (or use no player photos at all — typography-only scenes are fine).
+
+## Cut-outs must look clean
+- Use `engine/cutouts.py`: `load_cut(path, height)` + `nice_sticker(img, cut, x, y, shadow_rgb)` instead of `ed.sticker`. It detects sides where the photo frame cropped the player (a hand, elbow, waist) and fades them out, so limbs never end in a hard straight line in mid-air.
+- Prefer placing a cropped side against a screen edge or behind a card. If a cut-out has missing hands/ball/odd blobs (see notes in PHOTOS.md) use the photo as a **polaroid** instead.
+- Look at the stills image for every scene with a cut-out before rendering; fix anything that looks chopped.
+
+## Two daily slots
+- **NBA slot** (≈7:30 AM IST / 9 PM ET): NBA topic (news if big, else evergreen).
+- **NFL slot** (≈10:30 PM IST / 12 PM ET): NFL topic. On Sun/Mon/Tue/Fri (US) prefer reactions to the latest games; other days evergreen (records, "stats that sound fake", Guess the Player, all-time debates). Use only NFL players in the photo bank, or typography-only scenes.
 
 ## Pipeline (engine/)
 1. `cd engine && bash setup.sh` (installs deps, downloads the voice model from GitHub).
