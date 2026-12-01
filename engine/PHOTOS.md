@@ -92,3 +92,18 @@ Note: team in a photo may be OLD (e.g. Giannis, KD, Rodgers, Brady have moved on
 | photos_bank | clark_b | Caitlin Clark (WNBA, Indiana Fever) | Des Moines Public Schools, CC BY-SA 2.0 | _clark_b_cut.png |  |
 | photos_bank | clark_c | Caitlin Clark (WNBA, Indiana Fever) | John Mac, CC BY-SA 2.0 | _clark_c_cut.png | ball blurred in cut-out: polaroid only |
 | photos_bank | clark_d | Caitlin Clark (WNBA, Indiana Fever) | JazzyJoeyD, CC BY-SA 4.0 | - | 2024 WNBA Draft press conference: polaroid only |
+| photos_bank | cunningham_a | Sophie Cunningham (WNBA; cunningham_c = Mercury, others Fever) | John Mac, CC BY-SA 4.0 | _cunningham_a_cut.png |  |
+| photos_bank | cunningham_b | Sophie Cunningham (WNBA; cunningham_c = Mercury, others Fever) | John Mac, CC BY-SA 4.0 | _cunningham_b_cut.png |  |
+| photos_bank | cunningham_c | Sophie Cunningham (WNBA; cunningham_c = Mercury, others Fever) | John Mac, CC BY-SA 2.0 | _cunningham_c_cut.png | referee fragment in cut-out: polaroid only |
+| photos_bank | cunningham_d | Sophie Cunningham (WNBA; cunningham_c = Mercury, others Fever) | John Mac, CC BY-SA 4.0 | _cunningham_d_cut.png |  |
+| photos_bank | wilson_a | A'ja Wilson (WNBA, Aces) | John Mac, CC BY-SA 2.0 | _wilson_a_cut.png |  |
+| photos_bank | wilson_b | A'ja Wilson (WNBA, Aces) | Lorie Shaull, CC BY-SA 2.0 | _wilson_b_cut.png | ball cut off in cut-out: polaroid only |
+| photos_bank | sga_a | Shai Gilgeous-Alexander (Thunder; sga_c = Team Canada) | All-Pro Reels, CC BY-SA 2.0 | _sga_a_cut.png | defender's arm in frame: polaroid only |
+| photos_bank | sga_b | Shai Gilgeous-Alexander (Thunder; sga_c = Team Canada) | All-Pro Reels, CC BY-SA 2.0 | _sga_b_cut.png | edge fragments: prefer polaroid |
+| photos_bank | sga_c | Shai Gilgeous-Alexander (Thunder; sga_c = Team Canada) | Sandro Halank, CC BY-SA 4.0 | _sga_c_cut.png |  |
+| photos_bank | reaves_a | Austin Reaves (Lakers) | Erik Drost, CC BY 2.0 | _reaves_a_cut.png |  |
+| photos_bank | reaves_b | Austin Reaves (Lakers) | Erik Drost, CC BY 2.0 | _reaves_b_cut.png |  |
+| photos_bank | reaves_c | Austin Reaves (Lakers) | Erik Drost, CC BY 2.0 | _reaves_c_cut.png | defender in frame: polaroid only |
+| photos_bank | kawhi_a | Kawhi Leonard (Raptors 2019 photos — old team) | Chensiyuan, CC BY-SA 4.0 | _kawhi_a_cut.png |  |
+| photos_bank | kawhi_b | Kawhi Leonard (Raptors 2019 photos — old team) | Chensiyuan, CC BY-SA 4.0 | _kawhi_b_cut.png | teammate in frame: polaroid only |
+| photos_bank | brunson_a | Jalen Brunson (Knicks) | Erik Drost, CC BY 2.0 | _brunson_a_cut.png |  |
