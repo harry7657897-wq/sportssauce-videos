@@ -7,7 +7,7 @@ Instagram is disabled — do not post there. All dates/times in content follow *
 ## Hard rules
 - **Facts:** research with WebSearch first; every number must come from a source you retrieved this run (NBA.com, ESPN, AP, Basketball-Reference…). Check arithmetic in code. Use "reportedly" for unconfirmed news. Never guess.
 - **Photos:** use ONLY the photo bank in `engine/PHOTOS.md` (Wikimedia Commons, licensed). Never download or use other photos of players (no Getty, news sites, social media, AI images). Show the credit in small text on screen whenever a photo is visible, and put credits in the captions ("📸 Photo credit shown in video").
-  `photos_guess1` = LeBron James. `t_*` = Trinity Rodman, `b_*` = Ben Shelton, `h_*` = Robert Horry, `k_*` = Klay Thompson, `w_*` = Victor Wembanyama, `l_*` = Luka Dončić, `castle` = Stephon Castle.
+  `engine/PHOTOS.md` lists every slot with the player's name, credit, cut-outs and notes. `photos_bank/` holds NBA (Jokić, Giannis, Tatum, Jaylen Brown) and NFL (Mahomes, Kelce, Rodgers, Brady) players. Photos may show a player's OLD team — never present an old-team photo as their current team in text.
 - **No date on the video**, no match footage, no league logos as graphics. Don't copy other creators' scripts.
 - **Variety:** do not repeat a topic already posted (check `posted.md`). Rotate formats: news reaction, records, "stats that sound fake", milestone countdown/celebration, Guess the Player, debate.
 - Only pick a topic whose players are in the photo bank (or use no player photos at all — typography-only scenes are fine).
