@@ -8,6 +8,8 @@
 | 2026-12-01 | chiefs-at-rams-tnf-preview (FB photo, scheduled 5:30 PM ET) | Chiefs (8-3) at Rams (7-4) TNF Dec 3 preview | — | 1436529766217969_122107572819558468 |
 | 2026-12-01 | tom-brady-3-fake-stats | 3 Tom Brady Stats That Sound FAKE (But Are 100% Real) #nfl #shorts | eV2Cvtxm-Hs | 1436529766217969_122107715625558468 |
 | 2026-12-01 | guess-the-player-giannis | Guess the NBA Player From 4 Clues 🤔 #shorts (Giannis) | JknnpWy4wIo | 1436529766217969_122108064891558468 |
+| 2026-12-02 | knicks-blow-17-point-lead-bulls (FB photo) | Knicks blow 17-pt lead, lose 3 straight; Bulls win 123-117 (4th straight) | — | 1436529766217969_122108528031558468 |
+| 2026-12-02 | jerry-rice-receiving-yards-record (FB photo, scheduled 5:30 PM ET) | Most receiving yards ever: Rice 22,895, 5,403 ahead of Fitzgerald | — | 1436529766217969_122108528295558468 |
 
 Earlier (posted manually): Klay 14 threes from Ray Allen; 3 NBA stats that sound fake; Rodgers meltdown; Thanksgiving finishes; Rodman & Shelton split; LeBron record at 41; KD 33K; Warriors without Curry; no NBA on Thanksgiving. Wemby vs Luka (Nov 27 game) was NOT posted — don't post it now, it's stale.
 
