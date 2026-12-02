@@ -29,7 +29,16 @@ Instagram is disabled — do not post there. All dates/times in content follow *
   - `quote` — photo + white quote panel, name tag in team colour + context line. **Quote must be exact, short (under ~25 words), from a named reliable source, and verified in 2 sources**; say "(via OUTLET)" in context when it came from an interview/report.
   - `list` — scoreboard/ranking list (streaks, top games, odds-style tables) with a player cut-out on the right.
   - `split` — two players side by side + headline (trade rumours, debates, matchups).
-- Daily mix: one **NBA** + one **NFL** post. Prefer the freshest verified news (results, streaks, coach/player quotes, trades — use "reportedly"/"potential" for rumours), else evergreen (records, debates, "this or that").
+- Daily mix: one **NBA** + one **NFL** post, built for **engagement (comments, shares, follows) — NOT plain match results, scores or odds.** Owner's request (2026-12-02).
+  Use the engagement templates in `engine/post.py`, rotating so the same format never runs twice in a row (check posted.md):
+  - `versus` — "This or That" / "Who would you build around?" / "Better career?" with two bank players and a short verified stat under each.
+  - `guess` — Guess the Player: silhouette + 3–4 verified clues. Never reveal the name on the image or caption; reveal it in the NEXT day's caption ("Yesterday's answer: …") and log the answer in posted.md.
+  - `take` — Hot take / "Unpopular opinion" / "Agree or disagree?" — a debatable opinion (clearly an opinion, not a false fact) with the supporting stat in the caption.
+  - `list` — "Rank these" / "Name a better top 5" / all-time records, with a question asking fans to rank or fill the gap.
+  - `quote` — only for a big viral quote that sparks debate.
+  - Fresh news can be the hook (e.g. a big night → "Is he a top-5 player right now?" as a `take`/`versus`), but the post asks fans for an opinion instead of reporting a score.
+  - Questions must be genuine and specific ("Who's your pick and why?"). Avoid engagement-bait phrasing Facebook demotes: "Like for X / Share for Y", "Tag 3 friends", "Comment YES".
+
 - **No team or league logos**, no other outlets' graphics or photos — only photo-bank photos with credits. Never show a player in a photo whose team contradicts the headline (photos may be old-team: prefer close-ups where the jersey matters less, or say "former").
 - Same fact rules as videos. Look at each PNG before posting. Save as `posts/<slug>.png` on the `videos` branch, push, then post with Windsor `facebook_organic` `create_photo_post` (account `1436529766217969`) using `image_url` = `https://raw.githubusercontent.com/harry7657897-wq/sportssauce-videos/videos/posts/<slug>.png`:
   post #1 right away (≈9:30 AM ET); post #2 with `scheduled_publish_time` ≈ 5:30 PM ET the same US day (UTC ISO 8601).

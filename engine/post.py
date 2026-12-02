@@ -13,6 +13,11 @@ Templates:
   quote:    "quote": "...", "who": "MIKE MACDONALD", "context": "ON A POSSIBLE QB CHANGE"
   list:     "title": "IRON BOWL STREAK", "rows": [["30-23","2026","AUBURN"], ...], "row_colors": [[r,g,b],...], "cut": cut-out PNG for the right side, optional "cut_h" (height, default 1050) / "cut_dx" (right overhang, default 60)
   split:    two photos side by side + "lines"/"hi"/"sub" headline at the bottom
+  ENGAGEMENT templates (preferred for daily posts — see CLAUDE.md):
+  versus:   "question": "WHO'S THE BETTER QB?", "name"/"name2", "sub"/"sub2" (short verified stat), "accent"/"accent2", "tag" (default THIS OR THAT)
+  guess:    "cut": cut-out PNG (shown as a solid silhouette), "clues": [3-4 verified clues], "title" (default GUESS THE PLAYER), "cta", "cut_h"/"cut_dx"
+            Never put the name on the image or in the caption; reveal it in the next day's post caption.
+  take:     "take": "JOKIC IS THE BEST PASSING BIG EVER", "hi": ["BEST PASSING BIG"], "cut", "tag" (default HOT TAKE), "cta" (default AGREE OR DISAGREE?)
 Rules: every number/quote must be verified in 2+ sources the same run; quotes must be exact, short and attributed.
 No team or league logos. The brand badge is added automatically.
 """
@@ -174,13 +179,111 @@ def t_list(sp):
     return img.convert("RGB")
 
 
+def _wrap(d, text, fnt, maxw):
+    lines, cur = [], ""
+    for w_ in text.split():
+        t = (cur + " " + w_).strip()
+        if cur and d.textlength(t, font=fnt) > maxw: lines.append(cur); cur = w_
+        else: cur = t
+    return lines + [cur]
+
+
+def _top_bar(d, text, acc, y=40):
+    """Gold SPORTS SAUCE-style tag on the top-left (e.g. 'THIS OR THAT', 'HOT TAKE')."""
+    tw = d.textlength(text, font=BARLOW(48))
+    d.rectangle((40, y, 40 + tw + 32, y + 62), fill=acc); d.text((56, y + 31), text, font=BARLOW(48), fill=INK if sum(acc) > 380 else WHITE, anchor="lm")
+
+
+def t_versus(sp):
+    """This-or-that debate: two photos, name bars, VS disc, question headline on top."""
+    img = Image.new("RGB", (W, H), INK)
+    top = 300
+    a = cover(sp["photo"], (W // 2 - 4, H - top), sp.get("focus", (0.5, 0.2))); b = cover(sp["photo2"], (W // 2 - 4, H - top), sp.get("focus2", (0.5, 0.2)))
+    img.paste(a, (0, top)); img.paste(b, (W // 2 + 4, top))
+    gradient(img, H - 420, H - 60); d = ImageDraw.Draw(img)
+    acc = tuple(sp.get("accent", GOLD)); acc2 = tuple(sp.get("accent2", acc))
+    _top_bar(d, sp.get("tag", "THIS OR THAT").upper(), GOLD)
+    q = sp["question"].upper(); qs = fit_lines(d, [q], W - 260, 110, ANTON, 56)
+    d.text((40, 125), q, font=ANTON(qs), fill=WHITE, anchor="lt")
+    for i, (name, sub, col) in enumerate(((sp["name"], sp.get("sub", ""), acc), (sp["name2"], sp.get("sub2", ""), acc2))):
+        cx = W // 4 + i * W // 2; n = name.upper(); ns = fit_lines(d, [n], W // 2 - 60, 84, ANTON, 40)
+        d.text((cx, H - 210), n, font=ANTON(ns), fill=WHITE, anchor="mm")
+        if sub:
+            ss = fit_lines(d, [sub.upper()], W // 2 - 60, 40, BARLOW, 24)
+            tw = d.textlength(sub.upper(), font=BARLOW(ss))
+            d.rectangle((cx - tw / 2 - 16, H - 150, cx + tw / 2 + 16, H - 150 + ss + 16), fill=col)
+            d.text((cx, H - 150 + (ss + 16) // 2), sub.upper(), font=BARLOW(ss), fill=INK if sum(col) > 380 else WHITE, anchor="mm")
+    cy = top + (H - top) // 2 - 60
+    d.ellipse((W // 2 - 80, cy - 80, W // 2 + 80, cy + 80), fill=GOLD, outline=INK, width=8)
+    d.text((W // 2, cy + 4), "VS", font=ANTON(84), fill=INK, anchor="mm")
+    return img
+
+
+def t_guess(sp):
+    """Guess the Player: black silhouette from a cut-out + numbered clues. Answer goes in the NEXT post, never on the image."""
+    img = Image.new("RGBA", (W, H), (246, 244, 240, 255)); d = ImageDraw.Draw(img)
+    for yy in range(30, H, 40):
+        for xx in range(30, W, 40): d.ellipse((xx - 2, yy - 2, xx + 2, yy + 2), fill=(225, 220, 212))
+    acc = tuple(sp.get("accent", (24, 44, 104)))
+    sys.path.insert(0, HERE); from cutouts import load_cut
+    c = load_cut(sp["cut"], int(sp.get("cut_h", 900)))
+    sil = Image.new("RGBA", c.size, acc + (255,)); sil.putalpha(c.split()[3])
+    x = W - c.width + int(sp.get("cut_dx", 40)); y = H - 60 - c.height
+    img.alpha_composite(sil, (x, y)); d = ImageDraw.Draw(img)
+    d.text((x + c.width // 2, y + c.height // 3), "?", font=ANTON(260), fill=GOLD, anchor="mm")
+    _top_bar(d, "SPORTS SAUCE", GOLD)
+    t = sp.get("title", "GUESS THE PLAYER").upper(); ts = fit_lines(d, [t], W - 80, 120, ANTON, 60)
+    d.text((40, 120), t, font=ANTON(ts), fill=INK, anchor="lt")
+    yc = 140 + ts
+    for i, cl in enumerate(sp["clues"]):
+        d.ellipse((40, yc, 110, yc + 70), fill=acc); d.text((75, yc + 36), str(i + 1), font=ANTON(44), fill=WHITE, anchor="mm")
+        lines = _wrap(d, cl, BARLOW(44), 520)
+        for j, l in enumerate(lines): d.text((130, yc + 8 + j * 46), l, font=BARLOW(44), fill=INK)
+        yc += max(90, len(lines) * 46 + 40)
+    d.text((40, H - 90), sp.get("cta", "DROP YOUR GUESS IN THE COMMENTS").upper(), font=BARLOW(40), fill=acc)
+    return img.convert("RGB")
+
+
+def t_take(sp):
+    """Hot take / opinion card: big statement on team colour + AGREE OR DISAGREE footer, player cut-out bottom-right."""
+    acc = tuple(sp.get("accent", (24, 44, 104)))
+    img = Image.new("RGBA", (W, H), acc + (255,)); d = ImageDraw.Draw(img)
+    for yy in range(0, H, 14): d.line((0, yy, W, yy), fill=tuple(max(0, c - 12) for c in acc), width=2)
+    if sp.get("cut"):
+        sys.path.insert(0, HERE); from cutouts import load_cut, nice_sticker
+        c = load_cut(sp["cut"], int(sp.get("cut_h", 900))); nice_sticker(img, c, W - c.width + int(sp.get("cut_dx", 40)), H - 150 - c.height, (12, 12, 12)); d = ImageDraw.Draw(img)
+    _top_bar(d, sp.get("tag", "HOT TAKE").upper(), GOLD)
+    txt = sp["take"].upper(); hi = [h.upper() for h in sp.get("hi", [])]
+    size = 120; maxw = 660 if sp.get("cut") else W - 120
+    while size > 60:
+        lines = _wrap(d, txt, ANTON(size), maxw)
+        if len(lines) * size * 1.05 < 620: break
+        size -= 6
+    y = 150
+    for l in lines:
+        segs = [(l, WHITE)]
+        for h in hi:
+            out = []
+            for t_, c_ in segs:
+                if c_ == WHITE and h in t_: a_, b_ = t_.split(h, 1); out += [(a_, WHITE), (h, GOLD), (b_, WHITE)]
+                else: out.append((t_, c_))
+            segs = out
+        x = 50
+        for t_, c_ in segs:
+            if t_: d.text((x, y), t_, font=ANTON(size), fill=c_); x += d.textlength(t_, font=ANTON(size))
+        y += int(size * 1.05)
+    d.rectangle((0, H - 150, W, H), fill=INK)
+    d.text((W // 2, H - 92), sp.get("cta", "AGREE OR DISAGREE?").upper(), font=ANTON(64), fill=GOLD, anchor="mm")
+    return img.convert("RGB")
+
+
 def main(spec_path, out):
     sp = json.load(open(spec_path))
     sp = {k: (os.path.join(HERE, v) if k in ("photo", "photo2", "cut") and not os.path.isabs(v) else v) for k, v in sp.items()}
-    img = {"headline": t_headline, "quote": t_quote, "list": t_list, "split": t_split, "boxed": t_boxed}[sp["template"]](sp)
+    img = {"headline": t_headline, "quote": t_quote, "list": t_list, "split": t_split, "boxed": t_boxed, "versus": t_versus, "guess": t_guess, "take": t_take}[sp["template"]](sp)
     d = ImageDraw.Draw(img)
-    if sp["template"] != "list": badge(img)
-    credit(d, sp.get("credit", ""), color=(110, 110, 110) if sp["template"] in ("list", "quote") else (210, 210, 210))
+    if sp["template"] not in ("list", "guess"): badge(img)
+    credit(d, sp.get("credit", ""), color=(110, 110, 110) if sp["template"] in ("list", "quote", "guess") else (210, 210, 210))
     img.save(out, quality=92)
 
 
