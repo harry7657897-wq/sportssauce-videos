@@ -32,9 +32,12 @@ Instagram is disabled — do not post there. All dates/times in content follow *
 - Daily mix: one **NBA** + one **NFL** post, built for **engagement (comments, shares, follows) — NOT plain match results, scores or odds.** Owner's request (2026-12-02).
   Use the engagement templates in `engine/post.py`, rotating so the same format never runs twice in a row (check posted.md):
   - `versus` — "This or That" / "Who would you build around?" / "Better career?" with two bank players and a short verified stat under each.
-  - `guess` — Guess the Player: silhouette + 3–4 verified clues. Never reveal the name on the image or caption; reveal it in the NEXT day's caption ("Yesterday's answer: …") and log the answer in posted.md.
   - `take` — Hot take / "Unpopular opinion" / "Agree or disagree?" — a debatable opinion (clearly an opinion, not a false fact) with the supporting stat in the caption.
   - `list` — "Rank these" / "Name a better top 5" / all-time records, with a question asking fans to rank or fill the gap.
+  - `grid` — 3–4 players: "Pick one to start a franchise", "Rank these 4", "Start / Bench / Cut" (3 players, `labels`), "Who's the odd one out?".
+  - `stat` — "Stat that sounds fake": one giant verified number + what it means, with a cut-out.
+  - `take` and `versus` also cover: "Overrated or underrated?", "Unpopular opinion", "Finish the sentence…", "Better duo?", "Would you rather…" (set `tag`/`cta`).
+  - **No Guess the Player in photo posts** — that format is done in the videos.
   - `quote` — only for a big viral quote that sparks debate.
   - Fresh news can be the hook (e.g. a big night → "Is he a top-5 player right now?" as a `take`/`versus`), but the post asks fans for an opinion instead of reporting a score.
   - Questions must be genuine and specific ("Who's your pick and why?"). Avoid engagement-bait phrasing Facebook demotes: "Like for X / Share for Y", "Tag 3 friends", "Comment YES".

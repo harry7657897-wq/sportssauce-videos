@@ -15,8 +15,9 @@ Templates:
   split:    two photos side by side + "lines"/"hi"/"sub" headline at the bottom
   ENGAGEMENT templates (preferred for daily posts — see CLAUDE.md):
   versus:   "question": "WHO'S THE BETTER QB?", "name"/"name2", "sub"/"sub2" (short verified stat), "accent"/"accent2", "tag" (default THIS OR THAT)
-  guess:    "cut": cut-out PNG (shown as a solid silhouette), "clues": [3-4 verified clues], "title" (default GUESS THE PLAYER), "cta", "cut_h"/"cut_dx"
-            Never put the name on the image or in the caption; reveal it in the next day's post caption.
+  grid:     "photos": [3 or 4 paths], "names": [...], "question": "PICK ONE TO START A FRANCHISE", "tag" (default PICK ONE), optional "labels" (e.g. ["START","BENCH","CUT"]), "focuses"
+  stat:     "number": "22,895", "text": "what the number means", "sub": "context line", "cut", "accent", "tag" (default STAT THAT SOUNDS FAKE), "cta"
+  guess:    (NOT for photo posts — Guess the Player is done in the videos) silhouette + clues
   take:     "take": "JOKIC IS THE BEST PASSING BIG EVER", "hi": ["BEST PASSING BIG"], "cut", "tag" (default HOT TAKE), "cta" (default AGREE OR DISAGREE?)
 Rules: every number/quote must be verified in 2+ sources the same run; quotes must be exact, short and attributed.
 No team or league logos. The brand badge is added automatically.
@@ -277,13 +278,65 @@ def t_take(sp):
     return img.convert("RGB")
 
 
+def t_grid(sp):
+    """2x2 (4 players) or 1x3 (3 players) grid with name labels + question on top.
+    Uses: "Pick one to start a franchise", "Rank these 4", "Start / Bench / Cut", "Who's the odd one out?"."""
+    photos = sp["photos"]; names = [n.upper() for n in sp["names"]]; n = len(photos)
+    img = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(img)
+    top = 330; gap = 8; bottom = 40
+    cells = [(0, 0, 2, 2), (1, 0, 2, 2), (0, 1, 2, 2), (1, 1, 2, 2)] if n == 4 else [(i, 0, 3, 1) for i in range(3)]
+    focs = sp.get("focuses") or [(0.5, 0.2)] * n
+    for i, (cx, cy, cols, rows) in enumerate(cells):
+        cw = (W - gap * (cols - 1)) // cols; ch = (H - top - bottom - gap * (rows - 1)) // rows
+        x = cx * (cw + gap); y = top + cy * (ch + gap)
+        img.paste(cover(photos[i], (cw, ch), tuple(focs[i])), (x, y))
+        lab = sp.get("labels", [None] * n)[i]
+        d = ImageDraw.Draw(img)
+        g = Image.new("L", (1, 160)); [g.putpixel((0, k), int(220 * (k / 159) ** 1.3)) for k in range(160)]
+        img.paste(Image.new("RGB", (cw, 160), (8, 8, 10)), (x, y + ch - 160), g.resize((cw, 160))); d = ImageDraw.Draw(img)
+        ns = fit_lines(d, [names[i]], cw - 40, 60, ANTON, 30)
+        d.text((x + cw // 2, y + ch - 24), names[i], font=ANTON(ns), fill=WHITE, anchor="ms")
+        if lab:
+            tw = d.textlength(lab.upper(), font=BARLOW(36))
+            d.rectangle((x + 20, y + 20, x + 52 + tw, y + 72), fill=GOLD); d.text((x + 36, y + 46), lab.upper(), font=BARLOW(36), fill=INK, anchor="lm")
+    _top_bar(d, sp.get("tag", "PICK ONE").upper(), GOLD)
+    q = sp["question"].upper(); qs = 76
+    while qs > 44 and len(_wrap(d, q, ANTON(qs), W - 260)) > 2: qs -= 4
+    lines = _wrap(d, q, ANTON(qs), W - 260)
+    for j, l in enumerate(lines[:2]): d.text((40, 120 + j * int(qs * 1.02)), l, font=ANTON(qs), fill=WHITE)
+    return img
+
+
+def t_stat(sp):
+    """Stat that sounds fake: giant number + what it means, player cut-out, 'Sounds fake. It's real.'"""
+    acc = tuple(sp.get("accent", (24, 44, 104)))
+    img = Image.new("RGBA", (W, H), (246, 244, 240, 255)); d = ImageDraw.Draw(img)
+    for yy in range(30, H, 40):
+        for xx in range(30, W, 40): d.ellipse((xx - 2, yy - 2, xx + 2, yy + 2), fill=(225, 220, 212))
+    if sp.get("cut"):
+        sys.path.insert(0, HERE); from cutouts import load_cut, nice_sticker
+        c = load_cut(sp["cut"], int(sp.get("cut_h", 680))); nice_sticker(img, c, W - c.width + int(sp.get("cut_dx", 40)), H - 60 - c.height, acc); d = ImageDraw.Draw(img)
+    _top_bar(d, sp.get("tag", "STAT THAT SOUNDS FAKE").upper(), GOLD)
+    num = sp["number"]; ns = fit_lines(d, [num], W - 120, 300, ANTON, 120)
+    d.text((40, 130), num, font=ANTON(ns), fill=acc)
+    y = 150 + int(ns * 1.1)
+    maxw = 540 if sp.get("cut") else W - 100
+    for l in _wrap(d, sp["text"].upper(), ANTON(64), maxw): d.text((40, y), l, font=ANTON(64), fill=INK); y += 68
+    y += 20
+    for l in _wrap(d, sp.get("sub", "").upper(), BARLOW(40, False), maxw): d.text((40, y), l, font=BARLOW(40, False), fill=(70, 70, 70)); y += 44
+    cta = sp.get("cta", "SOUNDS FAKE. IT'S REAL.").upper(); tw = d.textlength(cta, font=BARLOW(46))
+    d.rectangle((40, H - 140, 40 + tw + 32, H - 76), fill=acc); d.text((56, H - 108), cta, font=BARLOW(46), fill=WHITE if sum(acc) < 380 else INK, anchor="lm")
+    return img.convert("RGB")
+
+
 def main(spec_path, out):
     sp = json.load(open(spec_path))
     sp = {k: (os.path.join(HERE, v) if k in ("photo", "photo2", "cut") and not os.path.isabs(v) else v) for k, v in sp.items()}
-    img = {"headline": t_headline, "quote": t_quote, "list": t_list, "split": t_split, "boxed": t_boxed, "versus": t_versus, "guess": t_guess, "take": t_take}[sp["template"]](sp)
+    if "photos" in sp: sp["photos"] = [p if os.path.isabs(p) else os.path.join(HERE, p) for p in sp["photos"]]
+    img = {"headline": t_headline, "quote": t_quote, "list": t_list, "split": t_split, "boxed": t_boxed, "versus": t_versus, "guess": t_guess, "take": t_take, "grid": t_grid, "stat": t_stat}[sp["template"]](sp)
     d = ImageDraw.Draw(img)
-    if sp["template"] not in ("list", "guess"): badge(img)
-    credit(d, sp.get("credit", ""), color=(110, 110, 110) if sp["template"] in ("list", "quote", "guess") else (210, 210, 210))
+    if sp["template"] not in ("list", "guess", "stat"): badge(img)
+    credit(d, sp.get("credit", ""), color=(110, 110, 110) if sp["template"] in ("list", "quote", "guess", "stat") else (210, 210, 210))
     img.save(out, quality=92)
 
 
