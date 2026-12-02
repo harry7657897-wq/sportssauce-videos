@@ -11,7 +11,7 @@ Templates:
   headline: "lines": ["LOST 7 STRAIGHT"], "hi": ["7 STRAIGHT"] (words drawn in accent), "sub": "BLEW DOUBLE-DIGIT LEADS IN 4 OF 7"
   boxed:    "lines": ["JAGUARS BEAT TITANS 37-20", "TO MOVE TO 8-3"]  (white boxes, accent text)
   quote:    "quote": "...", "who": "MIKE MACDONALD", "context": "ON A POSSIBLE QB CHANGE"
-  list:     "title": "IRON BOWL STREAK", "rows": [["30-23","2026","AUBURN"], ...], "row_colors": [[r,g,b],...], "cut": cut-out PNG for the right side
+  list:     "title": "IRON BOWL STREAK", "rows": [["30-23","2026","AUBURN"], ...], "row_colors": [[r,g,b],...], "cut": cut-out PNG for the right side, optional "cut_h" (height, default 1050) / "cut_dx" (right overhang, default 60)
   split:    two photos side by side + "lines"/"hi"/"sub" headline at the bottom
 Rules: every number/quote must be verified in 2+ sources the same run; quotes must be exact, short and attributed.
 No team or league logos. The brand badge is added automatically.
@@ -156,7 +156,7 @@ def t_list(sp):
     acc = tuple(sp.get("accent", (24, 44, 104)))
     if sp.get("cut"):
         sys.path.insert(0, HERE); from cutouts import load_cut, nice_sticker
-        c = load_cut(sp["cut"], 1050); nice_sticker(img, c, W - c.width + 60, H - 60 - c.height, acc); d = ImageDraw.Draw(img)
+        c = load_cut(sp["cut"], int(sp.get("cut_h", 1050))); nice_sticker(img, c, W - c.width + int(sp.get("cut_dx", 60)), H - 60 - c.height, acc); d = ImageDraw.Draw(img)
     d.rectangle((40, 40, 40 + d.textlength("SPORTS SAUCE", font=BARLOW(44)) + 30, 92), fill=GOLD)
     d.text((55, 66), "SPORTS SAUCE", font=BARLOW(44), fill=INK, anchor="lm")
     t = sp["title"].upper(); ts = fit_lines(d, [t], W - 300, 76, ANTON, 40)
