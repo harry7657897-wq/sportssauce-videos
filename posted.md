@@ -7,7 +7,10 @@
 | 2026-12-01 | celtics-rout-mavs-125-101 (FB photo) | Celtics rout Mavs 125-101, snap Dallas' 5-game streak; Tatum 22 pts 10 ast | — | 1436529766217969_122107572681558468 |
 | 2026-12-01 | chiefs-at-rams-tnf-preview (FB photo, scheduled 5:30 PM ET) | Chiefs (8-3) at Rams (7-4) TNF Dec 3 preview | — | 1436529766217969_122107572819558468 |
 | 2026-12-01 | tom-brady-3-fake-stats | 3 Tom Brady Stats That Sound FAKE (But Are 100% Real) #nfl #shorts | eV2Cvtxm-Hs | 1436529766217969_122107715625558468 |
+| 2026-12-01 | guess-the-player-giannis | Guess the NBA Player From 4 Clues 🤔 #shorts (Giannis) | JknnpWy4wIo | 1436529766217969_122108064891558468 |
 
 Earlier (posted manually): Klay 14 threes from Ray Allen; 3 NBA stats that sound fake; Rodgers meltdown; Thanksgiving finishes; Rodman & Shelton split; LeBron record at 41; KD 33K; Warriors without Curry; no NBA on Thanksgiving. Wemby vs Luka (Nov 27 game) was NOT posted — don't post it now, it's stale.
 
 Note (2026-11-30 run): Klay Thompson has NOT yet passed Ray Allen — 2,959 before Nov 25 (NBA.com) + 1 + 2 + 3 in the next three games ≈ 2,965; Sun-Sentinel (Nov 29) says 9 more to pass. Heat next play Dec 2 vs Hawks.
+
+Note (2026-12-01 ET run): Klay still had NOT passed Ray Allen (Heat's next game Dec 2 vs Hawks).
