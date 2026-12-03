@@ -18,9 +18,10 @@ Instagram is disabled — do not post there. All dates/times in content follow *
 - Prefer placing a cropped side against a screen edge or behind a card. If a cut-out has missing hands/ball/odd blobs (see notes in PHOTOS.md) use the photo as a **polaroid** instead.
 - Look at the stills image for every scene with a cut-out before rendering; fix anything that looks chopped.
 
-## Two daily slots
+## Three daily video slots
 - **NBA slot** (≈7:30 AM IST / 9 PM ET): NBA topic (news if big, else evergreen).
 - **NFL slot** (≈10:30 PM IST / 12 PM ET): NFL topic. On Sun/Mon/Tue/Fri (US) prefer reactions to the latest games; other days evergreen (records, "stats that sound fake", Guess the Player, all-time debates). Use only NFL players in the photo bank, or typography-only scenes.
+- **Flex slot** (≈3:00 AM IST / 4:30 PM ET): the single biggest verified story of the day from NBA, NFL or WNBA. Avoid the league/topic already used by today's other videos (check posted.md); WNBA is offseason Dec–Apr, so WNBA only when there is real news (free agency, awards, Caitlin Clark headlines) — otherwise evergreen.
 
 ## Daily Facebook photo posts (2 a day, one run)
 - Make each post with **`engine/post.py`** (news style, like ESPN/B-R/EssentiallySports graphics; the Sports Sauce logo badge is added top-right automatically). Read its docstring. Templates:
