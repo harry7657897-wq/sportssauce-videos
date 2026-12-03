@@ -107,3 +107,7 @@ Note: team in a photo may be OLD (e.g. Giannis, KD, Rodgers, Brady have moved on
 | photos_bank | kawhi_a | Kawhi Leonard (Raptors 2019 photos — old team) | Chensiyuan, CC BY-SA 4.0 | _kawhi_a_cut.png |  |
 | photos_bank | kawhi_b | Kawhi Leonard (Raptors 2019 photos — old team) | Chensiyuan, CC BY-SA 4.0 | _kawhi_b_cut.png | teammate in frame: polaroid only |
 | photos_bank | brunson_a | Jalen Brunson (Knicks) | Erik Drost, CC BY 2.0 | _brunson_a_cut.png |  |
+| photos_bank | l_b | Luka Dončić (Lakers, full body; cropped from a 2-player photo) | Erik Drost, CC BY 4.0 | _l_b_cut.png | full-body cut-out, clean |
+| photos_bank | bijan_a | Bijan Robinson (Falcons) | All-Pro Reels, CC BY-SA 4.0 | _bijan_a_cut.png | blurred teammate behind: polaroid/headline only, no cut-out |
+| photos_bank | scene_nuggets_knicks | Arena scene: Knicks at Nuggets, Ball Arena 2026 (wide, players tiny) | MhcL947, CC BY 4.0 | - | background/polaroid scene only; don't name players from it |
+| photos_bank | scene_nfl_paris | NFL Paris Game 2026 halftime show (Steelers at Saints, Oct 25 2026) | Like tears in rain, CC BY-SA 4.0 | - | background/polaroid scene for NFL international games |
