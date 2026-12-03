@@ -14,6 +14,7 @@
 | 2026-12-02 | jokic-3-fake-stats | 3 Nikola Jokić Stats That Sound FAKE (But Are 100% Real) #nba #shorts | pending (rate-limited twice; not uploaded) | 1436529766217969_122108884851558468 |
 | 2026-12-03 | sga-or-wemby-build-around (FB photo, template: versus) | Who do you build around for the next 5 years: SGA (back-to-back MVP) or Wemby (1st unanimous DPOY)? | — | 1436529766217969_122109116859558468 |
 | 2026-12-03 | burrow-best-qb-hot-take (FB photo, template: take, scheduled 5:30 PM ET) | Hot take: Burrow is the best QB in the NFL right now (30 TD, 73.4%, 294.2 YPG through Wk 12) | — | 1436529766217969_122109117003558468 |
+| 2026-12-03 | nfl-3-records-never-broken | 3 NFL Records That May NEVER Be Broken 🏈 #nfl #shorts (Emmitt rush yds, Rice TD catches, Brady playoff wins) | vuHUV8538_4 | 1436529766217969_122109185415558468 |
 
 Earlier (posted manually): Klay 14 threes from Ray Allen; 3 NBA stats that sound fake; Rodgers meltdown; Thanksgiving finishes; Rodman & Shelton split; LeBron record at 41; KD 33K; Warriors without Curry; no NBA on Thanksgiving. Wemby vs Luka (Nov 27 game) was NOT posted — don't post it now, it's stale.
 
