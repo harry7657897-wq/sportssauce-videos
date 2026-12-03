@@ -13,6 +13,28 @@ Instagram is disabled — do not post there. All dates/times in content follow *
 - **Freshness:** a game-reaction video must be about each team's MOST RECENT game. Before picking one, check (2 sources) whether either team has played again since; if so, skip it and choose a fresher game or an evergreen topic. Re-check this right before posting too.
 - Only pick a topic whose players are in the photo bank (or use no player photos at all — typography-only scenes are fine).
 
+## Monetization-safe variety (owner request 2026-12-04) — MUST follow
+YouTube does not monetize "inauthentic content" (template-made videos with little variation, mass-produced at scale),
+and the penalty is channel-wide. The owner cannot record his voice, so every video must show clear original value
+and visible variety. Before making a video, read the last 6 lines of `posted.md` and make sure the new one differs.
+- **Each format has its own look** (never reuse another format's palette/layout/opening):
+  | Format | Look | Voice |
+  |---|---|---|
+  | Stats that sound fake / Only player ever | cream light editorial, Poppins, pink/team accent (`ep_fake3.py`) | AI voice |
+  | Records / milestone countdown | dark navy gradient + gold, Anton numbers, big counters (`ss2` dark style) | AI voice |
+  | Statistical Twins | split screen in the two teams' colours, Barlow Condensed, "Player A / Player B" stat columns, reveal at the end | **silent** (music + on-screen text) |
+  | Guess the Player | charcoal/dark bg + one neon accent, silhouette, visible countdown bar per clue | **silent** |
+  | Debate / news reaction / then vs now | light bg in the main team's colours, big "THE TAKE:" card | AI voice |
+  Also vary within a format: different opening line style, colour accent, layout of cards and order of scenes.
+- **Silent videos:** `python3 ss2.py ep_<name> silent` (instead of `voice`) makes timing from caption reading time
+  (or `DUR = {scene_id: seconds}` in the episode). Raise `music_level` to ~0.35 and add ticks/whooshes on reveals.
+  Aim for at least one silent video every day (Twins or Guess the Player usually in the flex slot).
+- **Original take in every video:** end with a clear, defended opinion ("The take: …" + the stat that backs it)
+  that is our own analysis, then the comment question. No video may be only a list of facts.
+- **Descriptions:** write 2–4 sentences of original analysis (why it matters, context, our view) — never just the script.
+- **Titles:** don't reuse the same title pattern two videos in a row (e.g. not "3 … that …" twice).
+- Keep quality over quantity: if a video can't meet these rules, make a different topic rather than a near-copy.
+
 ## Cut-outs must look clean
 - Use `engine/cutouts.py`: `load_cut(path, height)` + `nice_sticker(img, cut, x, y, shadow_rgb)` instead of `ed.sticker`. It detects sides where the photo frame cropped the player (a hand, elbow, waist) and fades them out, so limbs never end in a hard straight line in mid-air.
 - Prefer placing a cropped side against a screen edge or behind a card. If a cut-out has missing hands/ball/odd blobs (see notes in PHOTOS.md) use the photo as a **polaroid** instead.
@@ -57,7 +79,7 @@ Instagram is disabled — do not post there. All dates/times in content follow *
    `ep_klayray.py` = milestone chase, `ep_fake3.py` = 3 surprising stats). Make a new `ep_<name>.py` with
    `NAME`, `SCENES` (id, spoken text with numbers written as words, caption text with digits), `CUES`,
    `SCENE_PHOTOS`, and `draw()`. Put photos for it in `photos_<NAME>/` (copy from the bank, with `credits.json`; cut-outs are `_<slot>_cut.png`).
-3. `python3 ss2.py ep_<name> voice` → check `<name>_timing.json`; aim for 35–50 s.
+3. `python3 ss2.py ep_<name> voice` (or `silent` for no-narration formats) → check `<name>_timing.json`; aim for 35–50 s.
 4. `python3 ss2.py ep_<name> stills 2 6 10 …` → **look at `<name>_stills.png`** and fix overlaps/overflow before rendering.
 5. `python3 ss2.py ep_<name> render /tmp/out.mp4`, then two-pass loudnorm to −14 LUFS (see below). Check duration 3–90 s, 1080x1920.
 6. Copy to `videos/<slug>.mp4`, commit, `git -c push.negotiate=true push origin videos`.

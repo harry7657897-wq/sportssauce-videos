@@ -264,6 +264,19 @@ def make_voice(ep, voice="am_michael", speed=None):
     json.dump(timing, open(f"{HERE}/{ep.NAME}_timing.json", "w"))
     print(f"voice {len(full)/SR:.1f}s")
 
+def make_silent(ep):
+    """No-narration video (music + sfx + on-screen captions only). Scene length comes from ep.DUR[sid]
+    if given, else reading time of the caption: 1.2 s + 0.36 s per word (min 2.2 s)."""
+    import soundfile as sf
+    durs = getattr(ep, "DUR", {}); t = 0.2; timing = []
+    for sid, _, cap in ep.SCENES:
+        d = durs.get(sid, max(2.2, 1.2 + 0.36 * len(cap.split())))
+        timing.append({"id": sid, "start": round(t, 3), "end": round(t + d, 3)})
+        t += d + getattr(ep, "GAP", {}).get(sid, 0.12)
+    sf.write(f"{HERE}/{ep.NAME}_voice.wav", np.zeros(int(SR * (t + 1.2)), np.float32), SR)
+    json.dump(timing, open(f"{HERE}/{ep.NAME}_timing.json", "w"))
+    print(f"silent {t + 1.2:.1f}s")
+
 # ---------- video ----------
 class Video:
     def __init__(self, ep):
@@ -385,6 +398,7 @@ if __name__ == "__main__":
     import ss2 as _m
     Video, make_voice = _m.Video, _m.make_voice
     if cmd == "voice": make_voice(ep)
+    elif cmd == "silent": _m.make_silent(ep)
     elif cmd == "stills":
         v = Video(ep); ims = [v.frame(float(t)).resize((360, 640)) for t in sys.argv[3:]]
         c = Image.new("RGB", (360 * min(4, len(ims)), 640 * ((len(ims) + 3) // 4)))
