@@ -21,7 +21,10 @@ Instagram is disabled — do not post there. All dates/times in content follow *
 ## Three daily video slots
 - **NBA slot** (≈7:30 AM IST / 9 PM ET): NBA topic (news if big, else evergreen).
 - **NFL slot** (≈10:30 PM IST / 12 PM ET): NFL topic. On Sun/Mon/Tue/Fri (US) prefer reactions to the latest games; other days evergreen (records, "stats that sound fake", Guess the Player, all-time debates). Use only NFL players in the photo bank, or typography-only scenes.
-- **Flex slot** (≈3:00 AM IST / 4:30 PM ET): the single biggest verified story of the day from NBA, NFL or WNBA. Avoid the league/topic already used by today's other videos (check posted.md); WNBA is offseason Dec–Apr, so WNBA only when there is real news (free agency, awards, Caitlin Clark headlines) — otherwise evergreen.
+- **Flex slot** (≈3:00 AM IST / 4:30 PM ET): mostly **evergreen stats content** from NBA, NFL or **WNBA** (WNBA evergreen is welcome any time of year, even in the offseason). Rotate formats, never the same twice in a row (check posted.md):
+  - **Statistical Twins** — "Player A vs Player B": show two anonymous stat lines that are nearly identical (same season or career, per-game or totals), let viewers guess, then reveal both players (one star + one surprise works best). Both players must be in the photo bank. Use the exact same stat definitions for both lines, from one source per league (Basketball-Reference / NBA.com, Pro-Football-Reference / NFL.com, WNBA.com / Basketball-Reference WNBA), confirmed in a second source.
+  - **Stats that sound fake**, **records that may never be broken**, **"only player ever"** stats, **career milestone countdowns**, **then vs now** comparisons, **Guess the Player from 3 stats**.
+  - Avoid the league already used by today's NBA/NFL videos when possible; a big breaking story can still take this slot.
 
 ## Daily Facebook photo posts (2 a day, one run)
 - Make each post with **`engine/post.py`** (news style, like ESPN/B-R/EssentiallySports graphics; the Sports Sauce logo badge is added top-right automatically). Read its docstring. Templates:
