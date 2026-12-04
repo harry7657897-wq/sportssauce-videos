@@ -20,6 +20,7 @@
 | 2026-12-04 | start-bench-cut-jokic-luka-tatum (FB photo, template: grid) | Start / Bench / Cut: Jokić (3x MVP), Luka (33.5 PPG scoring title), Tatum (2024 champ) | — | 1436529766217969_122109594663558468 |
 | 2026-12-04 | garrett-23-sack-record-stat (FB photo, template: stat, scheduled 5:30 PM ET) | Stat that sounds fake: Myles Garrett 23 sacks in 2025, NFL single-season record — can anyone get 24? | — | 1436529766217969_122109594903558468 |
 | 2026-12-04 | chiefs-beat-rams-17-10-tnf (NFL slot, format: news reaction, light gold + Chiefs red, Anton) | Mahomes Threw 2 Picks… and the Chiefs STILL Beat the Rams 🏈 #nfl #shorts | DsDJh_JpCF8 | 1436529766217969_122109662955558468 |
+| 2026-12-04 | aja-wilson-5-mvps-only-player-ever (flex, format: Only player ever, cream + Aces red, AI voice) | A'ja Wilson Did What NO WNBA Player Ever Had 🏆 #wnba #shorts (3 straight MVPs, 5 total, 2025 five-trophy season, 22.1 career PPG) | NOT UPLOADED — Windsor daily YouTube capacity used up (twice) | 1436529766217969_122109742641558468 |
 
 Earlier (posted manually): Klay 14 threes from Ray Allen; 3 NBA stats that sound fake; Rodgers meltdown; Thanksgiving finishes; Rodman & Shelton split; LeBron record at 41; KD 33K; Warriors without Curry; no NBA on Thanksgiving. Wemby vs Luka (Nov 27 game) was NOT posted — don't post it now, it's stale.
 
@@ -30,3 +31,5 @@ Note (2026-12-01 ET run): Klay still had NOT passed Ray Allen (Heat's next game 
 Note (2026-12-02 ET NBA run): Klay still had NOT passed Ray Allen — 2,972 after 7 threes vs Hawks on Tue Dec 1 (Florida Press, WSVN): needs 1 to tie, 2 to pass. Heat next play Thu Dec 3 vs Wizards.
 
 Note (2026-12-03 ET NBA run): Klay Thompson PASSED Ray Allen on Thu Dec 3 vs Wizards (missed first 7 threes, tied & passed in 3rd qtr; 2,974 at the pass, in his 954th game — AP, ESPN). Topic done — don't repeat. Video videos/klay-passes-ray-allen-no3.mp4 still needs a YouTube upload.
+
+Note (2026-12-04 ET flex run): WNBA facts checked — Kelsey Mitchell broke A'ja Wilson's single-season points record (1,021) in 2026, so don't use '1,021 record'. Hakeem (1994) had MVP+DPOY+Finals MVP+title but no scoring title; the 'only ever' claim needs all five incl. scoring title.
