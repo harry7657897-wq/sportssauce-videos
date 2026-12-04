@@ -16,6 +16,7 @@
 | 2026-12-03 | burrow-best-qb-hot-take (FB photo, template: take, scheduled 5:30 PM ET) | Hot take: Burrow is the best QB in the NFL right now (30 TD, 73.4%, 294.2 YPG through Wk 12) | — | 1436529766217969_122109117003558468 |
 | 2026-12-03 | nfl-3-records-never-broken | 3 NFL Records That May NEVER Be Broken 🏈 #nfl #shorts (Emmitt rush yds, Rice TD catches, Brady playoff wins) | vuHUV8538_4 | 1436529766217969_122109185415558468 |
 | 2026-12-04 | statistical-twins-sga-jordan (flex, format: Statistical Twins, silent) | Statistical Twins: Can You Name BOTH MVPs? 🤔🏀 #nba #shorts (SGA 2024-25 vs MJ 1990-91) | NOT UPLOADED — rate-limited twice | 1436529766217969_122109271053558468 |
+| 2026-12-03 | klay-passes-ray-allen-no3 (NBA slot, format: milestone, dark navy+gold) | Klay Thompson Just Passed Ray Allen — No. 3 All-Time in Threes 🎯 #nba #shorts | NOT UPLOADED — rate-limited twice | 1436529766217969_122109374025558468 |
 
 Earlier (posted manually): Klay 14 threes from Ray Allen; 3 NBA stats that sound fake; Rodgers meltdown; Thanksgiving finishes; Rodman & Shelton split; LeBron record at 41; KD 33K; Warriors without Curry; no NBA on Thanksgiving. Wemby vs Luka (Nov 27 game) was NOT posted — don't post it now, it's stale.
 
@@ -24,3 +25,5 @@ Note (2026-11-30 run): Klay Thompson has NOT yet passed Ray Allen — 2,959 befo
 Note (2026-12-01 ET run): Klay still had NOT passed Ray Allen (Heat's next game Dec 2 vs Hawks).
 
 Note (2026-12-02 ET NBA run): Klay still had NOT passed Ray Allen — 2,972 after 7 threes vs Hawks on Tue Dec 1 (Florida Press, WSVN): needs 1 to tie, 2 to pass. Heat next play Thu Dec 3 vs Wizards.
+
+Note (2026-12-03 ET NBA run): Klay Thompson PASSED Ray Allen on Thu Dec 3 vs Wizards (missed first 7 threes, tied & passed in 3rd qtr; 2,974 at the pass, in his 954th game — AP, ESPN). Topic done — don't repeat. Video videos/klay-passes-ray-allen-no3.mp4 still needs a YouTube upload.
