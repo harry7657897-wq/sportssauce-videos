@@ -17,6 +17,8 @@
 | 2026-12-03 | nfl-3-records-never-broken | 3 NFL Records That May NEVER Be Broken 🏈 #nfl #shorts (Emmitt rush yds, Rice TD catches, Brady playoff wins) | vuHUV8538_4 | 1436529766217969_122109185415558468 |
 | 2026-12-04 | statistical-twins-sga-jordan (flex, format: Statistical Twins, silent) | Statistical Twins: Can You Name BOTH MVPs? 🤔🏀 #nba #shorts (SGA 2024-25 vs MJ 1990-91) | NOT UPLOADED — rate-limited twice | 1436529766217969_122109271053558468 |
 | 2026-12-03 | klay-passes-ray-allen-no3 (NBA slot, format: milestone, dark navy+gold) | Klay Thompson Just Passed Ray Allen — No. 3 All-Time in Threes 🎯 #nba #shorts | NOT UPLOADED — rate-limited twice | 1436529766217969_122109374025558468 |
+| 2026-12-04 | start-bench-cut-jokic-luka-tatum (FB photo, template: grid) | Start / Bench / Cut: Jokić (3x MVP), Luka (33.5 PPG scoring title), Tatum (2024 champ) | — | 1436529766217969_122109594663558468 |
+| 2026-12-04 | garrett-23-sack-record-stat (FB photo, template: stat, scheduled 5:30 PM ET) | Stat that sounds fake: Myles Garrett 23 sacks in 2025, NFL single-season record — can anyone get 24? | — | 1436529766217969_122109594903558468 |
 
 Earlier (posted manually): Klay 14 threes from Ray Allen; 3 NBA stats that sound fake; Rodgers meltdown; Thanksgiving finishes; Rodman & Shelton split; LeBron record at 41; KD 33K; Warriors without Curry; no NBA on Thanksgiving. Wemby vs Luka (Nov 27 game) was NOT posted — don't post it now, it's stale.
 
