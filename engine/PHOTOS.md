@@ -88,7 +88,7 @@ Note: team in a photo may be OLD (e.g. Giannis, KD, Rodgers, Brady have moved on
 | photos_bank | watt_b | T.J. Watt (Steelers) | Cramerwiki, CC0 | _watt_b_cut.png |  |
 | photos_bank | watt_c | T.J. Watt (Steelers) | Joshua J. Seybert, Public domain | _watt_c_cut.png |  |
 | photos_bank | parsons_a | Micah Parsons (Packers, 2025) | All-Pro Reels, CC BY-SA 4.0 | _parsons_a_cut.png |  |
-| photos_bank | clark_a | Caitlin Clark (WNBA, Indiana Fever) | John Mac, CC BY-SA 2.0 | _clark_a_cut.png |  |
+| photos_bank | clark_a | Caitlin Clark (WNBA, Indiana Fever) | John Mac, CC BY-SA 2.0 | _clark_a_cut.png | ball removed, hand chopped in cut-out: polaroid only |
 | photos_bank | clark_b | Caitlin Clark (WNBA, Indiana Fever) | Des Moines Public Schools, CC BY-SA 2.0 | _clark_b_cut.png |  |
 | photos_bank | clark_c | Caitlin Clark (WNBA, Indiana Fever) | John Mac, CC BY-SA 2.0 | _clark_c_cut.png | ball blurred in cut-out: polaroid only |
 | photos_bank | clark_d | Caitlin Clark (WNBA, Indiana Fever) | JazzyJoeyD, CC BY-SA 4.0 | - | 2024 WNBA Draft press conference: polaroid only |
