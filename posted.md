@@ -24,6 +24,7 @@
 | 2026-12-04 | wemby-unanimous-dpoy-debate (NBA slot, format: debate, light silver + Spurs black/teal, AI voice) | Is Wemby Already the Best Defender EVER? 🤔🏀 #nba #shorts (1st unanimous DPOY, youngest at 22, 3.1 BPG/197 blk 2025-26, 4th Spur; record 4 DPOYs Mutombo/Wallace/Gobert) | NOT UPLOADED — Windsor daily YouTube capacity used up (twice) | 1436529766217969_122109809925558468 |
 | 2026-12-05 | most-nba-mvps-whos-next (FB photo, template: list) | Most NBA MVPs ever (Kareem 6, MJ 5, Russell 5, Wilt 4, LeBron 4) — who's next to 4: Jokić (3) or SGA (2)? | — | 1436529766217969_122110022361558468 |
 | 2026-12-05 | mahomes-or-allen-january (FB photo, template: versus, scheduled 5:30 PM ET) | Who do you want in January? Mahomes 4-0 vs Allen in playoffs; Allen/Bills 6-1 vs Mahomes in reg. season (after 13-10 Thanksgiving 2026 win) | — | 1436529766217969_122110022505558468 |
+| 2026-12-05 | lamar-greatest-running-qb-debate (NFL slot, format: debate, light lavender + Ravens purple/gold, AI voice) | Is Lamar Jackson the Greatest Running QB EVER? 🏈🤔 #nfl #shorts (1,206 yds 2019 QB record, only QB w/ two 1,000-yd seasons, passed Vick's 6,109 in 41 fewer games, 2 MVPs) | MqoVXdx68So | 1436529766217969_122110094133558468 |
 
 Earlier (posted manually): Klay 14 threes from Ray Allen; 3 NBA stats that sound fake; Rodgers meltdown; Thanksgiving finishes; Rodman & Shelton split; LeBron record at 41; KD 33K; Warriors without Curry; no NBA on Thanksgiving. Wemby vs Luka (Nov 27 game) was NOT posted — don't post it now, it's stale.
 
@@ -38,3 +39,5 @@ Note (2026-12-03 ET NBA run): Klay Thompson PASSED Ray Allen on Thu Dec 3 vs Wiz
 Note (2026-12-04 ET flex run): WNBA facts checked — Kelsey Mitchell broke A'ja Wilson's single-season points record (1,021) in 2026, so don't use '1,021 record'. Hakeem (1994) had MVP+DPOY+Finals MVP+title but no scoring title; the 'only ever' claim needs all five incl. scoring title.
 
 Note (2026-12-04 ET NBA run): Sixers at Hawks NBA Cup quarterfinal (Dec 4) was in progress/just finished but no final score or recap could be retrieved in 2 sources at posting time, so I chose an evergreen Wemby DPOY debate instead. Sources disagreed on the Sixers-Hawks head-to-head streak (NBA.com vs NBC), so re-check it before using. Also not yet on YouTube: klay-passes-ray-allen-no3, aja-wilson-5-mvps, statistical-twins-sga-jordan, jokic-3-fake-stats, wemby-unanimous-dpoy-debate.
+
+Note (2026-12-05 ET NFL run): Lamar Jackson is on IR (fractured/dislocated right thumb, hurt Nov 1 vs Bills; possible return ~Week 16) — don't present him as currently playing. QB single-season rushing record (1,206) and 'only QB with two 1,000-yd seasons' checked still standing through 2025 + 2026 to date.
