@@ -1,0 +1,6 @@
+{"template": "grid", "tag": "PICK ONE",
+ "question": "ONE CATCH TO WIN THE SUPER BOWL. WHO ARE YOU THROWING TO?",
+ "photos": ["photos_bank/rice_a.jpg", "photos_bank/kelce_a.jpg", "photos_bank/chase_a.jpg", "photos_bank/lamb_b.jpg"],
+ "names": ["JERRY RICE", "TRAVIS KELCE", "JA'MARR CHASE", "CEEDEE LAMB"],
+ "focuses": [[0.5, 0.2], [0.5, 0.2], [0.5, 0.2], [0.5, 0.2]],
+ "credit": "Anthony Quintano, CC BY 2.0 · All-Pro Reels, CC BY-SA 2.0 · All-Pro Reels, CC BY-SA 2.0 · AlexanderJonesi, CC BY-SA 2.0"}

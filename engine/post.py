@@ -11,7 +11,7 @@ Templates:
   headline: "lines": ["LOST 7 STRAIGHT"], "hi": ["7 STRAIGHT"] (words drawn in accent), "sub": "BLEW DOUBLE-DIGIT LEADS IN 4 OF 7"
   boxed:    "lines": ["JAGUARS BEAT TITANS 37-20", "TO MOVE TO 8-3"]  (white boxes, accent text)
   quote:    "quote": "...", "who": "MIKE MACDONALD", "context": "ON A POSSIBLE QB CHANGE"
-  list:     "title": "IRON BOWL STREAK", "rows": [["30-23","2026","AUBURN"], ...], "row_colors": [[r,g,b],...], "cut": cut-out PNG for the right side, optional "cut_h" (height, default 1050) / "cut_dx" (right overhang, default 60)
+  list:     "title": "IRON BOWL STREAK", "rows": [["30-23","2026","AUBURN"], ...], "row_colors": [[r,g,b],...], "cut": cut-out PNG for the right side, optional "cut_h" (height, default 1050) / "cut_dx" (right overhang, default 60), optional "cta" (question box under the rows; "cta_w" width, default 560)
   split:    two photos side by side + "lines"/"hi"/"sub" headline at the bottom
   ENGAGEMENT templates (preferred for daily posts — see CLAUDE.md):
   versus:   "question": "WHO'S THE BETTER QB?", "name"/"name2", "sub"/"sub2" (short verified stat), "accent"/"accent2", "tag" (default THIS OR THAT)
@@ -177,6 +177,11 @@ def t_list(sp):
         if len(r) > 1: d.text((60 + bw, y + (rh - 26) // 2 - (14 if len(r) > 2 else 0)), r[1], font=BARLOW(int(rh * 0.3)), fill=INK, anchor="lm")
         if len(r) > 2: d.text((60 + bw, y + (rh - 26) // 2 + 24), r[2], font=BARLOW(int(rh * 0.22), False), fill=(90, 90, 90), anchor="lm")
         d.line((40, y + rh - 12, 640, y + rh - 12), fill=(210, 205, 196), width=2); y += rh
+    if sp.get("cta"):  # optional fill-the-gap question under the rows (left column, beside the cut-out)
+        cw_ = int(sp.get("cta_w", 560)); cl = _wrap(d, sp["cta"].upper(), ANTON(58), cw_)
+        yy = y + 30; bh = len(cl) * 76 + 40
+        d.rectangle((40, yy, 80 + cw_, yy + bh), fill=INK)
+        for j, l in enumerate(cl): d.text((60, yy + 20 + j * 76), l, font=ANTON(58), fill=GOLD, anchor="lt")
     return img.convert("RGB")
 
 

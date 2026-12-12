@@ -1,0 +1,10 @@
+{"template": "list", "title": "NBA CUP MVPS. THEN WHAT?",
+ "rows": [["2023", "LEBRON · LAKERS", "LOST IN THE 1ST ROUND"],
+          ["2024", "GIANNIS · BUCKS", "LOST IN THE 1ST ROUND"],
+          ["2025", "BRUNSON · KNICKS", "WON THE NBA TITLE"],
+          ["2026", "TATUM · CELTICS", "???"]],
+ "row_colors": [[85, 37, 130], [0, 71, 27], [0, 107, 182], [0, 122, 51]],
+ "accent": [0, 122, 51],
+ "cut": "photos_bank/_tatum_a_cut2.png", "cut_h": 900, "cut_dx": 80,
+ "cta": "CAN BOSTON TURN THE CUP INTO A RING?",
+ "credit": "Erik Drost, CC BY 2.0"}
