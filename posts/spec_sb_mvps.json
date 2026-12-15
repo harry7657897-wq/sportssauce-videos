@@ -1,0 +1,10 @@
+{"template":"list","title":"MOST SUPER BOWL MVPS EVER",
+ "rows":[["5","TOM BRADY","XXXVI · XXXVIII · XLIX · LI · LV"],
+         ["3","JOE MONTANA","XVI · XIX · XXIV"],
+         ["3","PATRICK MAHOMES","LIV · LVII · LVIII"],
+         ["2","STARR · BRADSHAW","ELI MANNING ALSO HAS 2"]],
+ "row_colors":[[0,34,68],[170,0,0],[227,24,55],[90,90,90]],
+ "accent":[227,24,55],
+ "cut":"photos_bank/_mahomes_c_cut.png","cut_h":900,"cut_dx":80,
+ "cta":"CAN MAHOMES CATCH BRADY'S 5?",
+ "credit":"All-Pro Reels, CC BY-SA 2.0"}
