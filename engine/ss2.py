@@ -91,6 +91,7 @@ def pill(d, x, y, s, size=40, fg=None, bgc=None, anchor="l"):
     fg = fg or TH["ink"]; bgc = bgc or TH["acc"]
     f = M(size, 900); w = tw(d, s, f); h = int(size * 1.7)
     if anchor == "m": x = x - (w + size * 1.2) // 2
+    elif anchor == "r": x = x - (w + size * 1.2)
     d.rounded_rectangle((x, y, x + w + size * 1.2, y + h), h // 2, fill=bgc)
     text(d, (x + size * 0.6, y + h // 2), s, f, fg, "lm")
 
